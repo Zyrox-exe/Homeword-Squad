@@ -1,0 +1,7 @@
+.env
+.venv/
+pycache/
+*.py[cod]
+homework_helper.db
+agents.json
+.backboard/

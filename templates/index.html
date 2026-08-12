@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homework Helper Squad</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="brand-mark">H</div><div><p class="eyebrow">YOUR LEARNING CREW</p><h1>Homework Helper Squad</h1></div><span class="online"><i></i> Squad online</span></header>
+    <section class="hero"><div><p class="eyebrow">STUDY SMARTER, NOT HARDER</p><h2>One topic. A whole squad behind you.</h2><p>Get a clear lesson, an adaptive quiz, and coaching that remembers what to practice next.</p></div><div class="agent-stack"><span>Explainer</span><span>Quizmaster</span><span>Coach</span></div></section>
+    <section class="card setup" id="setup"><label for="topic">What are you learning today?</label><div class="controls"><input id="topic" maxlength="160" placeholder="Try: Photosynthesis"><select id="level"><option>Class 5-6</option><option selected>Class 7-8</option><option>Class 9-10</option><option>Class 11-12</option><option>Beginner</option></select><button id="teachButton">Teach Me <b>→</b></button></div><p class="hint">Pick a subject and your squad will build a focused study session.</p></section>
+    <p class="status" id="status" aria-live="polite">Ready when you are.</p>
+    <section class="card hidden" id="lessonPanel"><div class="section-heading"><div><p class="eyebrow">EXPLAINER'S LESSON</p><h2 id="lessonTitle">Your lesson</h2></div><button class="secondary" id="quizButton">Make my quiz →</button></div><article id="lesson"></article></section>
+    <section class="card hidden" id="quizPanel"><div class="section-heading"><div><p class="eyebrow">QUIZMASTER'S CHALLENGE</p><h2>Show what you know</h2></div><span class="pill">8 questions</span></div><form id="quizForm"></form><button id="submitButton" class="hidden">Ask Coach to check my work →</button></section>
+    <section class="card hidden" id="resultsPanel"><div class="section-heading"><div><p class="eyebrow">COACH'S REPORT</p><h2>Progress, unlocked.</h2></div><button class="secondary" id="practiceButton">Practice Again</button></div><div class="score-row"><div class="score" id="score"></div><p id="advice"></p></div><div class="insights"><div><h3>You're strong at</h3><ul id="strengths"></ul></div><div><h3>Practice next</h3><ul id="weakSpots"></ul></div></div><div id="feedback" class="feedback"></div></section>
+    <section class="card progress"><div class="section-heading"><div><p class="eyebrow">YOUR LEARNING TRAIL</p><h2>Recent progress</h2></div></div><div id="history"><p class="muted">Complete a quiz to start your learning trail.</p></div></section>
+  </main><script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
